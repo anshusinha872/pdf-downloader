@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>SelfStudys PDF Downloader</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>📚 SelfStudys PDF Downloader</h2>
+    </div>
+    
+    <div class="content">
+      <div id="pdfInfo" class="info-box">
+        <p class="loading">Detecting PDF...</p>
+      </div>
+
+      <div class="buttons">
+        <button id="downloadBtn" class="btn btn-primary" disabled>
+          ⬇️ Download PDF
+        </button>
+      </div>
+
+      <div class="settings">
+        <label class="checkbox-label">
+          <input type="checkbox" id="autoDownload">
+          <span>Auto-download on page load</span>
+        </label>
+      </div>
+
+      <div class="stats" id="stats">
+        <p class="small-text">Total downloads: <span id="downloadCount">0</span></p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="small-text">v1.0.0 | Works on SelfStudys.com</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
